@@ -1,0 +1,17 @@
+*{ /*Univerzální selektor - Upravuje všechno na stránce*/
+    background-color: aqua;
+}
+
+p{ /* Typový selektor */
+    color: orange; /* Barva písma */
+}
+
+#Spytihněv{ /* Selektor identifikátoru */
+    background-color: black; /* Barva pozadí */
+    color: blueviolet;
+}
+
+.Řehoř{ /* Selektor třídy */
+    border: solid green;
+    color: maroon;
+}

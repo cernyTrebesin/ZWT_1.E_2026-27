@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formuláře</title>
+</head>
+<body>
+    <form action="">
+        <label for="jmeno">Jméno:</label> <!--Popisek-->
+        <input type="text" id="jmeno"> <!--Textové pole-->
+        <br>
+        <label for="narozeni">Datum narození:</label>
+        <input type="date" id="narozeni"> <!--Pole pro datum-->
+        <br>
+        <label for="vek">Věk:</label>
+        <input type="number" id="vek" min="0" max="130"> <!--Pole pro číslo-->
+        <br>
+        <label for="muz">Muž</label>
+        <input type="radio" name="pohlavi" id="muz"> <!--Radio button- může být naknliknut pouze jeden ze skupiny-->
+        <label for="zena">Žena</label>
+        <input type="radio" name="pohlavi" id="zena">
+        <label for="jine">Jiné</label>
+        <input type="radio" name="pohlavi" id="jine">
+        <br>
+        Koníčky: <br> <!--Checkbox - zaškrtávací políčka-->
+        <label for="vareni">Vaření</label>
+        <input type="checkbox" name="konicky" id="vareni">
+        <label for="hry">Hry</label>
+        <input type="checkbox" name="konicky" id="hry">
+        <label for="gambling">Gambling</label>
+        <input type="checkbox" name="konicky" id="gambling">
+        <br>
+        <input type="reset">
+        <input type="submit">
+        <input type="button" value="Spusť funkci">
+    </form>
+</body>
+</html>
