@@ -1,0 +1,20 @@
+/*
+selektor{
+    vlastnost: hodnota vlastnosti;
+}
+*/
+
+body{
+    background: linear-gradient(red, black);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+p{
+    border-style: solid;
+    border-color: orange;
+    border-radius: 10%;
+    border-top-color: pink;
+    border-bottom-left-radius: 50%;
+    border-width: 20px;
+}
