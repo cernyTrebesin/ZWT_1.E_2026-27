@@ -1,0 +1,16 @@
+/*
+display: umožňujeměnit vlastnosti HTML elementů
+ inline; přepíše element na řádkový element
+ block; přepíše element na blokový element
+ inline-block; má vlastnosti blokových elementů (lze nastavit výšku a šířku) a vlastnosti řádkových elementů (defaultně nezabýrá celou šířku stránky, ale pouze prostor, který potřebuje)
+ none; skryje celý element
+*/
+div{
+    background-color: aqua;
+    width: 300px;
+    height: 200px;
+    display: none;
+}
+span{
+    background-color: orange;
+}

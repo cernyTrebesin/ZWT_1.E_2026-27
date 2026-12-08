@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+
+#navigace{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #f7dce5;
+    color: #8d5368;
+    padding: 20px;
+
+    ul{
+        display: flex;
+        list-style-type: none;
+        gap: 20px;
+    }
+}
+
+a{
+    text-decoration: none;
+}
+
+#banner{
+    background-color: #fcebdc;
+    padding: 25px;
+    img{
+        width: 100%;
+        border-radius: 15px;
+    }
+}
+
+#sluzby{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 30px;
+    .karta{
+        width: 45%;
+        background-color: #b9b9f1;
+        padding: 20px;
+        border-radius: 15px;
+        ul{
+            margin: 20px 30px
+        }
+    }
+}
+
+#onas{
+    background-color: #b9b9f1;
+    padding: 25px;
+
+    h2{
+        color: #b66e87;
+        margin-bottom: 20px;
+    }
+}

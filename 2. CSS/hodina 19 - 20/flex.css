@@ -1,0 +1,23 @@
+#rodič{
+    width: 500px;
+    height: 500px;
+    background-color: palevioletred;
+    display: flex;
+    flex-direction: row; /*Mění hlavní osu*/ 
+    justify-content: center; /*Umožňuje pozicovat prvky po hlavní ose*/
+    align-items: flex-start; /*Pozicuje prvky na vedlejší ose*/
+    flex-wrap: wrap; /*Zalomí prvky, které se nevejdou*/
+    /*align-content: center;*/ /*Pozicuje řádky, v případě, že existuje více řádků*/
+}
+
+
+
+.dítě{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(58, 110, 155);
+}
+#prvek3{
+    align-self: center; /*Pozicuje jeden prvek na vedlejší ose*/
+    order: 1; /*Mění pořadí prvku*/
+}

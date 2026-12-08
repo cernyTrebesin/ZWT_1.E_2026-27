@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#obal{
+    width: 300px;
+    background-color: #C2DFE3;
+    margin: auto;
+    padding: 5px;
+}
+
+#jmeno{
+   text-align: center; 
+   background-color: #5C6B73;
+   border-radius: 5px;
+   padding: 15px;
+   font-size: 20px;
+   font-family:'Arial Narrow', Arial, sans-serif;
+   color: white;
+}
+
+#omne{
+    border-radius: 5px;
+    background-color: #E0FBFC;
+    margin: 10px 0;
+    padding: 10px;
+    h2{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    p{
+        font-size: 12px;
+    }
+}
+
+#kontakt{
+    text-align: center;
+    background-color: #252337;
+    color: white;
+    border-radius: 5px;
+    padding: 15px;
+}
